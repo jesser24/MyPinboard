@@ -4,7 +4,7 @@
 
 ![Bibliothèque en thème sombre](docs/images/bibliotheque-sombre.png)
 
-> Les captures viennent de l’aperçu navigateur avec des données de démonstration. Le rendu Windows (Acrylic, Mica) peut différer.
+*Captures avec des données de démonstration.*
 
 ## Fonctionnalités
 
